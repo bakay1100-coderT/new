@@ -61,13 +61,32 @@
 </head>
 <body>
 
-    <h1 id="text">thế thử đọc cái này xem🙄</h1>
+    <h1 id="text">thế thử đọc cái này xem hay cực 🙄</h1>
 
-    <button onclick="goLink()">Bấm vào đây đi 👀</button>
+    <button onclick="troll()">Bấm vào đây đi 👀</button>
 
     <script>
-        function goLink() {
-            window.location.href = "https://file.nhasachmienphi.com/pdf/nhasachmienphi-doc-vi-bat-ky-ai-de-khong-bi-lua-doi-va-loi-dung.pdf";
+        let count = 0;
+
+        function troll() {
+            let text = document.getElementById("text");
+            count++;
+
+            if (count === 1) {
+                text.innerHTML = "Ơ chưa được 😆 thêm lần nữa đê";
+            } 
+            else if (count === 2) {
+                text.innerHTML = "Ơ vẫn chưa được à 😏 chắc mạng lag ấy ấn tiếp nhé";
+            }
+            else if (count === 3) {
+                text.innerHTML = "Đây ấn nốt lần này là ra luôn này";
+            }
+            else if (count === 4) {
+                text.innerHTML = "Ơ vẫn tin à, thế thôi tin nốt lần này nhé :)))";
+            }
+            else if (count === 5) {
+                window.location.href = "https://file.nhasachmienphi.com/pdf/nhasachmienphi-doc-vi-bat-ky-ai-de-khong-bi-lua-doi-va-loi-dung.pdf";
+            }
         }
     </script>
 
